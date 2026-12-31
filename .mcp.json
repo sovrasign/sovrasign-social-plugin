@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sovrasign-social": {
+      "type": "http",
+      "url": "https://social.sovrasign.com/mcp"
+    }
+  }
+}
