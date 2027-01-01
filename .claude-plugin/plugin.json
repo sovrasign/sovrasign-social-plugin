@@ -1,7 +1,7 @@
 {
   "name": "sovrasign-social",
   "displayName": "Sovrasign Social",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plan, write and schedule your LinkedIn posts with Claude: get set up in one chat, review your week, and put dates on your Backlog. Nothing goes out until you approve it.",
   "author": {
     "name": "Sovrasign LLC",
