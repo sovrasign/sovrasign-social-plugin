@@ -1,7 +1,7 @@
 {
   "name": "sovrasign-social",
   "displayName": "Sovrasign Social",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Plan, write and schedule your LinkedIn posts with Claude: get set up in one chat, review your week, and put dates on your Backlog. Nothing goes out until you approve it.",
   "author": {
     "name": "Sovrasign LLC",
@@ -11,7 +11,6 @@
   "homepage": "https://social.sovrasign.com",
   "license": "MIT",
   "keywords": ["linkedin", "social media", "posts", "scheduling", "content", "writing"],
-  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://social.sovrasign.com/get-started",
   "supportUrl": "https://social.sovrasign.com/faq",
   "privacyPolicyUrl": "https://social.sovrasign.com/privacy",
